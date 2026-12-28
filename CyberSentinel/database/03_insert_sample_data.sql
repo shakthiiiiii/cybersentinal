@@ -1,5 +1,4 @@
 -- Sample data for CyberSentinelDB
--- Run after 02_create_tables.sql
 -- Counts: 12 clients, 16 log sources, 12 analysts, 12 rules, 18 incidents, 240 events
 
 USE CyberSentinelDB;
