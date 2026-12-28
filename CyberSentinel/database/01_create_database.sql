@@ -1,3 +1,2 @@
-DROP DATABASE IF EXISTS CyberSentinelDB;
 CREATE DATABASE CyberSentinelDB;
 USE CyberSentinelDB;
