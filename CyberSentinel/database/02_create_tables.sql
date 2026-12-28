@@ -1,14 +1,6 @@
 -- Creating the 6 tables for CyberSentinelDB
--- Run after 01_create_database.sql
 
 USE CyberSentinelDB;
-
-DROP TABLE IF EXISTS Incident;
-DROP TABLE IF EXISTS SecurityEvent;
-DROP TABLE IF EXISTS CorrelationRule;
-DROP TABLE IF EXISTS Analyst;
-DROP TABLE IF EXISTS LogSource;
-DROP TABLE IF EXISTS Client;
 
 CREATE TABLE Client (
     ClientID INT NOT NULL AUTO_INCREMENT,
